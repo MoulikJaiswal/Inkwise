@@ -1,0 +1,18 @@
+{
+  "name": "Inkwise — Handwritten Notes & PDF Studio",
+  "short_name": "Inkwise",
+  "description": "Local-first handwritten note-taking, PDF annotation, and lecture study studio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
